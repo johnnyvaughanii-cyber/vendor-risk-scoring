@@ -1,0 +1,125 @@
+# Scoring methodology for vendor risk.
+# Every weight and threshold lives in this file. The code holds no scoring numbers.
+
+methodology_version = "1.0"
+
+tiers = ["Low", "Moderate", "High", "Critical"]
+
+# Inherent risk: the business owner answers 4 profiling questions.
+# Each answer is worth points. More points = more risk before controls.
+
+[inherent.points.data_type]
+none = 0
+internal = 1
+confidential = 2
+regulated = 4      # GLBA consumer financial data, SSNs, account numbers
+
+[inherent.points.data_volume]
+none = 0
+under_10k = 1
+10k_to_100k = 2
+over_100k = 3
+
+[inherent.points.system_access]
+none = 0
+vendor_hosted = 1  # our data sits in their system only
+integrated = 2     # API, SSO, or file transfer into our systems
+privileged = 4     # admin or network access to our environment
+
+[inherent.points.criticality]
+low = 0
+moderate = 1
+high = 2
+critical = 4       # an outage stops lending or servicing
+
+
+# A vendor gets the highest tier whose minimum it meets. Maximum score is 15.
+[inherent.tier_minimums]
+Critical = 11
+High = 7
+Moderate = 3
+Low = 0
+
+# Floors: any 1 of these sets a minimum tier, regardless of points.
+[[inherent.floor]]
+field = "data_type"
+value = "regulated"
+minimum_tier = "High"
+reason = "Regulated consumer financial data"
+
+[[inherent.floor]]
+field = "system_access"
+value = "privileged"
+minimum_tier = "High"
+reason = "Privileged access to our environment"
+
+[[inherent.floor]]
+field = "criticality"
+value = "critical"
+minimum_tier = "High"
+reason = "Supports a critical business process"
+
+
+# Control evaluation: how each questionnaire answer is scored.
+# Gap 0.0 = control in place. Gap 1.0 = control not in place.
+[answer_gaps]
+yes = 0.0
+partial = 0.5
+no = 1.0
+no_response = 1.0         # left blank or missing from the response file
+unsupported_claim = 1.0   # Yes or Partial, but required evidence not provided
+na_unjustified = 1.0      # N/A with no justification
+# N/A with a justification is left out of the math entirely.
+
+# Control strength = 100 x (1 - weighted gaps / total weight of applicable questions)
+# A vendor gets the highest band whose minimum it meets.
+[control_strength_bands]
+Strong = 85
+Adequate = 70
+Weak = 50
+Inadequate = 0
+
+
+# Residual risk: find the row for the inherent tier, then the column for the control strength band.
+[residual_matrix.Critical]
+Strong = "Moderate"
+Adequate = "High"
+Weak = "Critical"
+Inadequate = "Critical"
+
+[residual_matrix.High]
+Strong = "Low"
+Adequate = "Moderate"
+Weak = "High"
+Inadequate = "Critical"
+
+[residual_matrix.Moderate]
+Strong = "Low"
+Adequate = "Low"
+Weak = "Moderate"
+Inadequate = "High"
+
+[residual_rules]
+key_control_failure_floor = "High"   # any failed key control sets residual risk to at least High
+not_assessed_below = "Moderate"      # Low inherent risk vendors get no questionnaire
+
+
+# Outcomes
+# What happens next, based on residual risk.
+[disposition]
+Low = "Approve"
+Moderate = "Approve; track open follow-up items to closure"
+High = "Conditional approval; remediation plan required before contract signature or renewal"
+Critical = "Escalate; Third-Party Risk Committee risk acceptance required"
+
+# Months until the next full reassessment, based on inherent risk.
+[reassessment_months]
+Critical = 12
+High = 12
+Moderate = 24
+Low = 36
+
+# Days the vendor has to close a follow-up item.
+[follow_up_days]
+key_control = 30
+other = 90
