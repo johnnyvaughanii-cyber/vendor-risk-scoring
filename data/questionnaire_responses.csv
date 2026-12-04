@@ -46,7 +46,7 @@ V02,AM-04,Yes,VM-Destruction-Procedure.pdf,,
 V02,APP-01,Yes,VM-SDLC-Security-Testing.pdf,,
 V02,APP-02,Yes,VM-Pentest-Summary-2026.pdf,,
 V02,TM-01,Yes,VM-Vuln-Remediation-Q3-2026.pdf,,
-V02,TM-02,Partial,VM-SIEM-Retention-Settings.png,,Logs retained for 6 months
+V02,TM-02,Yes,VM-SIEM-Retention-Settings.png,,
 V02,IM-01,Yes,VM-IR-Plan-and-Tabletop-2026.pdf,,
 V02,IM-02,Yes,VM-MSA-Incident-Notice-Clause.pdf,,
 V02,OR-01,Yes,VM-BCDR-Test-2026.pdf,,
@@ -63,7 +63,7 @@ V02,ES-01,Yes,VM-EDR-Encryption-Coverage.xlsx,,
 V02,CS-01,Yes,VM-CIS-Scan-Summary-2026.pdf,,
 V02,CM-01,Yes,VM-Regulatory-Register-2026.xlsx,,
 V02,AI-01,Yes,VM-AI-Data-Use-Clause.pdf,,
-V02,AI-02,Partial,VM-AI-Human-Review-Procedure.pdf,,Human review applies to flagged identity matches only
+V02,AI-02,Yes,VM-AI-Human-Review-Procedure.pdf,,
 V02,AI-03,No,,,AI governance policy planned for 2027
 V03,IA-01,Yes,FW-InfoSec-Policy.pdf,,
 V03,IA-02,No,,,Pursuing SOC 2 Type 1 in 2027
