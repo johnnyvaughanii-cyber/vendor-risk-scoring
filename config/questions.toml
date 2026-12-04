@@ -1,0 +1,335 @@
+# Vendor security questionnaire
+# Every question is original. Domain names come from the 21 SIG risk domains
+# that Shared Assessments publishes. SIG question text is licensed and not reproduced here.
+
+questionnaire_version = "1.0"
+
+[[question]]
+id = "IA-01"
+domain = "Information Assurance"
+text = "Do you have a written information security policy that management approves and reviews at least annually?"
+weight = 2
+key = false
+applies_from = "Moderate"
+evidence_from = "High"
+evidence_request = "Current information security policy showing approval and review dates"
+
+[[question]]
+id = "IA-02"
+domain = "Information Assurance"
+text = "Has an independent auditor issued a SOC 2 Type 2 report or ISO/IEC 27001 certificate within the last 12 months that covers the services you provide to us?"
+weight = 3
+key = true
+applies_from = "Moderate"
+evidence_from = "Moderate"
+evidence_request = "SOC 2 Type 2 report or ISO/IEC 27001 certificate with Statement of Applicability, issued within 12 months"
+
+[[question]]
+id = "ERM-01"
+domain = "Enterprise Risk Management"
+text = "Do you perform a documented risk assessment at least annually, with results reviewed by senior management?"
+weight = 2
+key = false
+applies_from = "Moderate"
+evidence_from = "High"
+evidence_request = "Most recent risk assessment summary and evidence of management review"
+
+[[question]]
+id = "AC-01"
+domain = "Access Control"
+text = "Is multi-factor authentication required for all administrative access to systems that store or process our data?"
+weight = 3
+key = true
+applies_from = "Moderate"
+evidence_from = "High"
+evidence_request = "Identity provider MFA policy configuration covering administrative accounts"
+
+[[question]]
+id = "AC-02"
+domain = "Access Control"
+text = "Is multi-factor authentication required for all remote access by your workforce?"
+weight = 2
+key = false
+applies_from = "Moderate"
+evidence_from = "High"
+evidence_request = "Remote access or VPN configuration showing MFA enforcement"
+
+[[question]]
+id = "AC-03"
+domain = "Access Control"
+text = "Are user access rights to systems that store our data reviewed at least quarterly, with inappropriate access removed?"
+weight = 2
+key = false
+applies_from = "High"
+evidence_from = "High"
+evidence_request = "Most recent quarterly access review with sign-off and removal tickets"
+
+[[question]]
+id = "AC-04"
+domain = "Access Control"
+text = "Is system access removed within 24 hours of a workforce member's termination?"
+weight = 2
+key = false
+applies_from = "Moderate"
+evidence_from = "Critical"
+evidence_request = "Offboarding procedure and a sample of termination tickets with access removal timestamps"
+
+[[question]]
+id = "AM-01"
+domain = "Asset and Information Management"
+text = "Is our data encrypted at rest using AES-256 or an equivalent algorithm?"
+weight = 3
+key = true
+applies_from = "Moderate"
+evidence_from = "High"
+evidence_request = "Encryption-at-rest configuration for the data stores that hold our data"
+
+[[question]]
+id = "AM-02"
+domain = "Asset and Information Management"
+text = "Is our data encrypted in transit using TLS 1.2 or higher?"
+weight = 2
+key = false
+applies_from = "Moderate"
+evidence_from = "High"
+evidence_request = "TLS configuration or a recent external TLS scan result"
+
+[[question]]
+id = "AM-03"
+domain = "Asset and Information Management"
+text = "Do you maintain an inventory of the systems and locations where our data is stored?"
+weight = 1
+key = false
+applies_from = "High"
+evidence_from = "Critical"
+evidence_request = "Data inventory or data flow diagram covering our data"
+
+[[question]]
+id = "AM-04"
+domain = "Asset and Information Management"
+text = "At contract end, is our data returned or securely destroyed, with a certificate of destruction provided?"
+weight = 2
+key = false
+applies_from = "Moderate"
+evidence_from = "Critical"
+evidence_request = "Data retention and destruction procedure and a sample certificate of destruction"
+
+[[question]]
+id = "APP-01"
+domain = "Application Management"
+text = "Do applications that process our data go through security testing (static analysis, dynamic testing, or code review) before release?"
+weight = 2
+key = false
+applies_from = "High"
+evidence_from = "Critical"
+evidence_request = "Secure development procedure and evidence of pre-release security testing"
+
+[[question]]
+id = "APP-02"
+domain = "Application Management"
+text = "Is an independent penetration test performed at least annually, with critical and high findings remediated?"
+weight = 2
+key = false
+applies_from = "High"
+evidence_from = "High"
+evidence_request = "Penetration test executive summary and remediation status of critical and high findings"
+
+[[question]]
+id = "TM-01"
+domain = "Threat Management"
+text = "Are critical vulnerabilities on internet-facing systems remediated within 15 days?"
+weight = 2
+key = false
+applies_from = "Moderate"
+evidence_from = "High"
+evidence_request = "Vulnerability management procedure and a remediation timeline report for the last quarter"
+
+[[question]]
+id = "TM-02"
+domain = "Threat Management"
+text = "Are security logs collected centrally, retained for at least 12 months, and monitored for alerts?"
+weight = 2
+key = false
+applies_from = "High"
+evidence_from = "Critical"
+evidence_request = "Logging and monitoring standard and SIEM retention settings"
+
+[[question]]
+id = "IM-01"
+domain = "Cybersecurity Incident Management"
+text = "Do you have a documented incident response plan that is tested at least annually?"
+weight = 2
+key = false
+applies_from = "Moderate"
+evidence_from = "High"
+evidence_request = "Incident response plan and the most recent tabletop exercise report"
+
+[[question]]
+id = "IM-02"
+domain = "Cybersecurity Incident Management"
+text = "Will you notify us within 72 hours of confirming a security incident that affects our data?"
+weight = 3
+key = true
+applies_from = "Moderate"
+evidence_from = "High"
+evidence_request = "Contract clause or policy excerpt committing to 72-hour incident notification"
+
+[[question]]
+id = "OR-01"
+domain = "Operational Resilience"
+text = "Do you have a business continuity and disaster recovery plan that is tested at least annually, with results documented?"
+weight = 2
+key = false
+applies_from = "High"
+evidence_from = "High"
+evidence_request = "BC/DR plan and the most recent test results"
+
+[[question]]
+id = "OR-02"
+domain = "Operational Resilience"
+text = "Are backups of our data taken at least daily, with restores tested at least annually?"
+weight = 2
+key = false
+applies_from = "High"
+evidence_from = "Critical"
+evidence_request = "Backup configuration and the most recent restore test record"
+
+[[question]]
+id = "OR-03"
+domain = "Operational Resilience"
+text = "Do your recovery time objectives for the services you provide us meet the contracted service levels?"
+weight = 1
+key = false
+applies_from = "Critical"
+evidence_from = "Critical"
+evidence_request = "Documented RTO and RPO for our services compared with the contracted service levels"
+
+[[question]]
+id = "NP-01"
+domain = "Nth Party Management"
+text = "Do you maintain an inventory of subcontractors that store, process, or access our data, and will you share it with us?"
+weight = 2
+key = false
+applies_from = "Moderate"
+evidence_from = "High"
+evidence_request = "Subcontractor inventory listing services and data access"
+
+[[question]]
+id = "NP-02"
+domain = "Nth Party Management"
+text = "Do you assess the security of those subcontractors before onboarding and at least annually?"
+weight = 2
+key = false
+applies_from = "High"
+evidence_from = "Critical"
+evidence_request = "Third-party risk procedure and the most recent assessment of a subcontractor that handles our data"
+
+[[question]]
+id = "NP-03"
+domain = "Nth Party Management"
+text = "Will you notify us before adding a subcontractor that will access our data?"
+weight = 1
+key = false
+applies_from = "High"
+evidence_from = "Critical"
+evidence_request = "Contract clause or policy excerpt covering subcontractor change notification"
+
+[[question]]
+id = "HR-01"
+domain = "Human Resources Security"
+text = "Do workforce members with access to our data complete background checks before access is granted, where the law permits?"
+weight = 2
+key = false
+applies_from = "Moderate"
+evidence_from = "Critical"
+evidence_request = "Background check policy and attestation of completion for staff with access to our data"
+
+[[question]]
+id = "HR-02"
+domain = "Human Resources Security"
+text = "Do workforce members complete security awareness training at least annually?"
+weight = 1
+key = false
+applies_from = "Moderate"
+evidence_from = "High"
+evidence_request = "Training completion report for the last 12 months"
+
+[[question]]
+id = "PM-01"
+domain = "Privacy Management"
+text = "Is our data used only to provide the contracted services, and never sold or used for your own purposes?"
+weight = 3
+key = false
+applies_from = "Moderate"
+evidence_from = "High"
+evidence_request = "Data processing agreement or contract clause restricting data use"
+
+[[question]]
+id = "PM-02"
+domain = "Privacy Management"
+text = "Do you have a process to support consumer privacy requests within regulatory timeframes?"
+weight = 1
+key = false
+applies_from = "High"
+evidence_from = "Critical"
+evidence_request = "Privacy request handling procedure"
+
+[[question]]
+id = "ES-01"
+domain = "Endpoint Security"
+text = "Are endpoints with access to our data protected by managed endpoint detection and response and full-disk encryption?"
+weight = 2
+key = false
+applies_from = "High"
+evidence_from = "Critical"
+evidence_request = "EDR and disk encryption coverage report"
+
+[[question]]
+id = "CS-01"
+domain = "Cloud Services"
+text = "If our data is hosted with a cloud provider, is the environment configured against a recognized baseline such as the CIS Benchmarks and monitored for drift?"
+weight = 2
+key = false
+applies_from = "High"
+evidence_from = "Critical"
+evidence_request = "Cloud configuration baseline and the most recent compliance scan summary"
+
+[[question]]
+id = "CM-01"
+domain = "Compliance Management"
+text = "Do you track the laws and regulations that apply to the services you provide us, including GLBA and state privacy laws, and review compliance at least annually?"
+weight = 1
+key = false
+applies_from = "High"
+evidence_from = "Critical"
+evidence_request = "Regulatory obligations register and the most recent compliance review"
+
+[[question]]
+id = "AI-01"
+domain = "Artificial Intelligence"
+text = "If AI or machine learning processes our data, is our data excluded from model training unless we approve it in writing?"
+weight = 3
+key = false
+applies_from = "Moderate"
+evidence_from = "High"
+evidence_request = "Contract clause or AI data use policy excluding our data from model training"
+
+[[question]]
+id = "AI-02"
+domain = "Artificial Intelligence"
+text = "Does a person review AI outputs that affect our data or decisions before they are used, and is model performance monitored?"
+weight = 2
+key = false
+applies_from = "High"
+evidence_from = "Critical"
+evidence_request = "Human review procedure and model performance monitoring report"
+
+[[question]]
+id = "AI-03"
+domain = "Artificial Intelligence"
+text = "Do you have an AI governance policy covering risk assessment, acceptable use, and accountability, aligned to a framework such as ISO/IEC 42001 or the NIST AI RMF?"
+weight = 1
+key = false
+applies_from = "High"
+evidence_from = "Critical"
+evidence_request = "AI governance policy and the framework it aligns to"
