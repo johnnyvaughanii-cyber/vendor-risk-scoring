@@ -1,0 +1,5 @@
+# Inputs and outputs must stay byte-for-byte identical
+# so their SHA-256 fingerprints match on every machine.
+config/** -text
+data/** -text
+output/** -text

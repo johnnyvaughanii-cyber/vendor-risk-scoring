@@ -1,0 +1,9 @@
+vendor_id,vendor_name,service,business_owner,data_type,data_volume,system_access,criticality,assessment_date
+V01,Loanquay,Loan servicing platform,VP Loan Servicing,regulated,over_100k,vendor_hosted,critical,2026-11-09
+V02,Verimarrow,Identity verification and KYC API,Director of Compliance,regulated,over_100k,integrated,high,2026-11-12
+V03,Fenwright IT Services,Managed IT services and help desk,IT Director,confidential,10k_to_100k,privileged,high,2026-11-16
+V04,Helpcairn,Customer support ticketing platform,Customer Support Manager,confidential,10k_to_100k,integrated,moderate,2026-11-18
+V05,Scrivenmoor AI,AI document extraction for loan applications,VP Lending Operations,regulated,10k_to_100k,integrated,moderate,2026-11-20
+V06,Postmeadow,Email marketing platform,Marketing Director,confidential,over_100k,vendor_hosted,low,2026-11-23
+V07,Shredwick Records Management,Paper records storage and shredding,Facilities Manager,regulated,under_10k,none,low,2026-11-24
+V08,Quillfen Office Supply,Office supplies,Office Manager,none,none,none,low,2026-11-25
