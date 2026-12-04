@@ -1,0 +1,53 @@
+vendor_id,vendor_name,question_id,domain,key_control,issue,request,due_date
+V01,Loanquay,AM-03,Asset and Information Management,No,Control partially in place,Data inventory or data flow diagram covering our data,2027-02-07
+V01,Loanquay,OR-03,Operational Resilience,No,Control partially in place,Documented RTO and RPO for our services compared with the contracted service levels,2027-02-07
+V01,Loanquay,NP-02,Nth Party Management,No,Control partially in place,Third-party risk procedure and the most recent assessment of a subcontractor that handles our data,2027-02-07
+V02,Verimarrow,IA-02,Information Assurance,Yes,Evidence not provided,"SOC 2 Type 2 report or ISO/IEC 27001 certificate with Statement of Applicability, issued within 12 months",2026-12-12
+V02,Verimarrow,AC-01,Access Control,Yes,Evidence not provided,Identity provider MFA policy configuration covering administrative accounts,2026-12-12
+V02,Verimarrow,HR-01,Human Resources Security,No,Evidence not provided,Background check policy and attestation of completion for staff with access to our data,2027-02-10
+V02,Verimarrow,AI-03,Artificial Intelligence,No,Control not in place,AI governance policy and the framework it aligns to,2027-02-10
+V03,Fenwright IT Services,IA-02,Information Assurance,Yes,Control not in place,"SOC 2 Type 2 report or ISO/IEC 27001 certificate with Statement of Applicability, issued within 12 months",2026-12-16
+V03,Fenwright IT Services,ERM-01,Enterprise Risk Management,No,No response,Most recent risk assessment summary and evidence of management review,2027-02-14
+V03,Fenwright IT Services,AC-01,Access Control,Yes,Control not in place,Identity provider MFA policy configuration covering administrative accounts,2026-12-16
+V03,Fenwright IT Services,AC-03,Access Control,No,No response,Most recent quarterly access review with sign-off and removal tickets,2027-02-14
+V03,Fenwright IT Services,AC-04,Access Control,No,No response,Offboarding procedure and a sample of termination tickets with access removal timestamps,2027-02-14
+V03,Fenwright IT Services,AM-01,Asset and Information Management,Yes,Control partially in place,Encryption-at-rest configuration for the data stores that hold our data,2026-12-16
+V03,Fenwright IT Services,AM-03,Asset and Information Management,No,No response,Data inventory or data flow diagram covering our data,2027-02-14
+V03,Fenwright IT Services,AM-04,Asset and Information Management,No,Control not in place,Data retention and destruction procedure and a sample certificate of destruction,2027-02-14
+V03,Fenwright IT Services,APP-02,Application Management,No,Control not in place,Penetration test executive summary and remediation status of critical and high findings,2027-02-14
+V03,Fenwright IT Services,TM-01,Threat Management,No,Control partially in place,Vulnerability management procedure and a remediation timeline report for the last quarter,2027-02-14
+V03,Fenwright IT Services,TM-02,Threat Management,No,No response,Logging and monitoring standard and SIEM retention settings,2027-02-14
+V03,Fenwright IT Services,IM-01,Cybersecurity Incident Management,No,Control partially in place,Incident response plan and the most recent tabletop exercise report,2027-02-14
+V03,Fenwright IT Services,OR-01,Operational Resilience,No,No response,BC/DR plan and the most recent test results,2027-02-14
+V03,Fenwright IT Services,OR-02,Operational Resilience,No,Control partially in place,Backup configuration and the most recent restore test record,2027-02-14
+V03,Fenwright IT Services,NP-01,Nth Party Management,No,Control not in place,Subcontractor inventory listing services and data access,2027-02-14
+V03,Fenwright IT Services,NP-02,Nth Party Management,No,No response,Third-party risk procedure and the most recent assessment of a subcontractor that handles our data,2027-02-14
+V03,Fenwright IT Services,NP-03,Nth Party Management,No,Control not in place,Contract clause or policy excerpt covering subcontractor change notification,2027-02-14
+V03,Fenwright IT Services,PM-02,Privacy Management,No,No response,Privacy request handling procedure,2027-02-14
+V03,Fenwright IT Services,CM-01,Compliance Management,No,No response,Regulatory obligations register and the most recent compliance review,2027-02-14
+V04,Helpcairn,AM-03,Asset and Information Management,No,Control partially in place,Data inventory or data flow diagram covering our data,2027-02-16
+V04,Helpcairn,NP-03,Nth Party Management,No,Control partially in place,Contract clause or policy excerpt covering subcontractor change notification,2027-02-16
+V04,Helpcairn,AI-02,Artificial Intelligence,No,Control partially in place,Human review procedure and model performance monitoring report,2027-02-16
+V05,Scrivenmoor AI,ERM-01,Enterprise Risk Management,No,Control partially in place,Most recent risk assessment summary and evidence of management review,2027-02-18
+V05,Scrivenmoor AI,AC-03,Access Control,No,Control partially in place,Most recent quarterly access review with sign-off and removal tickets,2027-02-18
+V05,Scrivenmoor AI,AM-03,Asset and Information Management,No,Control not in place,Data inventory or data flow diagram covering our data,2027-02-18
+V05,Scrivenmoor AI,APP-02,Application Management,No,Control partially in place,Penetration test executive summary and remediation status of critical and high findings,2027-02-18
+V05,Scrivenmoor AI,TM-02,Threat Management,No,Control partially in place,Logging and monitoring standard and SIEM retention settings,2027-02-18
+V05,Scrivenmoor AI,OR-01,Operational Resilience,No,Control partially in place,BC/DR plan and the most recent test results,2027-02-18
+V05,Scrivenmoor AI,NP-01,Nth Party Management,No,Control partially in place,Subcontractor inventory listing services and data access,2027-02-18
+V05,Scrivenmoor AI,NP-02,Nth Party Management,No,Control not in place,Third-party risk procedure and the most recent assessment of a subcontractor that handles our data,2027-02-18
+V05,Scrivenmoor AI,HR-02,Human Resources Security,No,Evidence not provided,Training completion report for the last 12 months,2027-02-18
+V05,Scrivenmoor AI,PM-02,Privacy Management,No,Control not in place,Privacy request handling procedure,2027-02-18
+V05,Scrivenmoor AI,CM-01,Compliance Management,No,Control partially in place,Regulatory obligations register and the most recent compliance review,2027-02-18
+V05,Scrivenmoor AI,AI-02,Artificial Intelligence,No,Control partially in place,Human review procedure and model performance monitoring report,2027-02-18
+V05,Scrivenmoor AI,AI-03,Artificial Intelligence,No,Control not in place,AI governance policy and the framework it aligns to,2027-02-18
+V06,Postmeadow,TM-01,Threat Management,No,Control partially in place,Vulnerability management procedure and a remediation timeline report for the last quarter,2027-02-21
+V06,Postmeadow,HR-01,Human Resources Security,No,Control partially in place,Background check policy and attestation of completion for staff with access to our data,2027-02-21
+V06,Postmeadow,AI-01,Artificial Intelligence,No,N/A without justification,Contract clause or AI data use policy excluding our data from model training,2027-02-21
+V07,Shredwick Records Management,ERM-01,Enterprise Risk Management,No,Control not in place,Most recent risk assessment summary and evidence of management review,2027-02-22
+V07,Shredwick Records Management,AC-03,Access Control,No,Control partially in place,Most recent quarterly access review with sign-off and removal tickets,2027-02-22
+V07,Shredwick Records Management,TM-02,Threat Management,No,Control not in place,Logging and monitoring standard and SIEM retention settings,2027-02-22
+V07,Shredwick Records Management,OR-01,Operational Resilience,No,Control partially in place,BC/DR plan and the most recent test results,2027-02-22
+V07,Shredwick Records Management,NP-02,Nth Party Management,No,Control partially in place,Third-party risk procedure and the most recent assessment of a subcontractor that handles our data,2027-02-22
+V07,Shredwick Records Management,PM-02,Privacy Management,No,Control not in place,Privacy request handling procedure,2027-02-22
+V07,Shredwick Records Management,CM-01,Compliance Management,No,Control partially in place,Regulatory obligations register and the most recent compliance review,2027-02-22

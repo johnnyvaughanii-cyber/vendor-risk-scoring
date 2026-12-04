@@ -1,0 +1,9 @@
+vendor_id,vendor_name,service,business_owner,assessment_date,inherent_points,inherent_tier,control_strength,control_band,key_control_failures,residual_tier,disposition,open_follow_ups,next_reassessment
+V01,Loanquay,Loan servicing platform,VP Loan Servicing,2026-11-09,12,Critical,96.6,Strong,,Moderate,Approve; track open follow-up items to closure,3,2027-11-09
+V02,Verimarrow,Identity verification and KYC API,Director of Compliance,2026-11-12,11,Critical,86.2,Strong,IA-02; AC-01,High,Conditional approval; remediation plan required before contract signature or renewal,4,2027-11-12
+V03,Fenwright IT Services,Managed IT services and help desk,IT Director,2026-11-16,10,High,42.0,Inadequate,IA-02; AC-01; AM-01,Critical,Escalate; Third-Party Risk Committee risk acceptance required,19,2027-11-16
+V04,Helpcairn,Customer support ticketing platform,Customer Support Manager,2026-11-18,7,High,96.9,Strong,,Low,Approve,3,2027-11-18
+V05,Scrivenmoor AI,AI document extraction for loan applications,VP Lending Operations,2026-11-20,9,High,78.9,Adequate,,Moderate,Approve; track open follow-up items to closure,13,2027-11-20
+V06,Postmeadow,Email marketing platform,Marketing Director,2026-11-23,6,Moderate,87.2,Strong,,Low,Approve,3,2028-11-23
+V07,Shredwick Records Management,Paper records storage and shredding,Facilities Manager,2026-11-24,5,High,81.1,Adequate,,Moderate,Approve; track open follow-up items to closure,7,2027-11-24
+V08,Quillfen Office Supply,Office supplies,Office Manager,2026-11-25,0,Low,Not assessed,Not assessed,,Low,Approve,0,2029-11-25
